@@ -1,6 +1,6 @@
 cask "zashiki" do
-  version "0.69.0"
-  sha256 "467406b34526f3f62d5eb3a909d316f75e2eff768bdd765f7365de54149cfb8a"
+  version "0.70.0"
+  sha256 "a4e8c8315c50fb1eb0dece87e323675d7ee543edb086cdc84a3d8e53c890670c"
 
   url "https://github.com/kounetsuman/zashiki/releases/download/v#{version}/Zashiki_#{version}_aarch64.dmg",
       verified: "github.com/kounetsuman/zashiki/"
